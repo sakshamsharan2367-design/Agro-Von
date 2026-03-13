@@ -1,6 +1,13 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+## Screenshots 
+
+<img width="531" height="956" alt="image" src="https://github.com/user-attachments/assets/5f25d678-7967-4fef-a315-42a543cfef27" />
+<img width="530" height="941" alt="image" src="https://github.com/user-attachments/assets/c60ab82f-367c-4f04-8cc6-72d7309e57ff" />
+<img width="548" height="963" alt="image" src="https://github.com/user-attachments/assets/8669694b-8171-4be4-9181-10861d3d28b9" />
+<img width="572" height="971" alt="image" src="https://github.com/user-attachments/assets/27b5f87c-8e21-46d5-aa82-4efe9f6c64e2" />
+<img width="560" height="959" alt="image" src="https://github.com/user-attachments/assets/ea778cc6-48e4-438b-b251-fc5584a14337" />
+
+
+
 
 # Run and deploy your AI Studio app
 
